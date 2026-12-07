@@ -1,6 +1,6 @@
 ## 👋 About Me
 
-Hi, I'm **George Adriel Kurniawan**, a passionate **AI Engineer** based in **Jakarta, Indonesia** with **5+ years** of experience. <br/>I specialize in AI & ML.
+Hi, I'm **George Adriel Kurniawan**, a **AI Engineer** based in **Jakarta, Indonesia** with **5+ years** of experience. <br/>I specialize in AI & ML.
 
 ## 📬 Contact
 <div style="height:fit-content;display:flex;flex-wrap:wrap; gap: 10px;"><span style="display:inline-flex;align-items:center;gap:6px;height:20px;">
